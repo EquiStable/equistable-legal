@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Datenschutzerklärung – EquiManager</title>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --brown:  #5c3d1e;
+      --bg:     #f6f1e8;
+      --text:   #231911;
+      --muted:  #7d6a52;
+      --border: rgba(60,40,18,.10);
+      --radius: 12px;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.7;
+      padding: 0 16px 80px;
+    }
+
+    /* ── Header ─────────────────────────────────────────────── */
+    header {
+      max-width: 720px;
+      margin: 48px auto 40px;
+      padding: 32px 36px;
+      background: var(--brown);
+      border-radius: var(--radius);
+      color: #fff;
+    }
+
+    header .logo {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 16px;
+    }
+
+    header .logo-icon {
+      font-size: 32px;
+      line-height: 1;
+    }
+
+    header .logo-name {
+      font-size: 22px;
+      font-weight: 700;
+      letter-spacing: -0.3px;
+    }
+
+    header h1 {
+      font-size: 28px;
+      font-weight: 700;
+      letter-spacing: -0.5px;
+      margin-bottom: 8px;
+    }
+
+    header p {
+      font-size: 15px;
+      opacity: 0.80;
+    }
+
+    /* ── Content ─────────────────────────────────────────────── */
+    main {
+      max-width: 720px;
+      margin: 0 auto;
+    }
+
+    .card {
+      background: #fff;
+      border-radius: var(--radius);
+      border: 1px solid var(--border);
+      padding: 28px 32px;
+      margin-bottom: 20px;
+    }
+
+    .card h2 {
+      font-size: 18px;
+      font-weight: 700;
+      color: var(--brown);
+      margin-bottom: 14px;
+      padding-bottom: 10px;
+      border-bottom: 2px solid var(--border);
+    }
+
+    .card h3 {
+      font-size: 15px;
+      font-weight: 600;
+      margin: 16px 0 6px;
+      color: var(--text);
+    }
+
+    .card p, .card li {
+      font-size: 14.5px;
+      color: var(--text);
+      margin-bottom: 8px;
+    }
+
+    .card ul, .card ol {
+      padding-left: 20px;
+      margin-bottom: 8px;
+    }
+
+    .card li {
+      margin-bottom: 4px;
+    }
+
+    .info-box {
+      background: rgba(92,61,30,.06);
+      border-left: 3px solid var(--brown);
+      border-radius: 6px;
+      padding: 12px 16px;
+      margin: 12px 0;
+      font-size: 14px;
+      color: var(--muted);
+    }
+
+    a { color: var(--brown); text-decoration: underline; }
+
+    .badge {
+      display: inline-block;
+      background: rgba(92,61,30,.10);
+      color: var(--brown);
+      font-size: 12px;
+      font-weight: 600;
+      padding: 3px 10px;
+      border-radius: 20px;
+      margin-bottom: 14px;
+    }
+
+    footer {
+      max-width: 720px;
+      margin: 40px auto 0;
+      font-size: 13px;
+      color: var(--muted);
+      text-align: center;
+    }
+
+    @media (max-width: 600px) {
+      header { padding: 22px 20px; }
+      .card  { padding: 20px 18px; }
+    }
+  </style>
+</head>
+<body>
+
+<!-- ── HEADER ──────────────────────────────────────────────── -->
+<header>
+  <div class="logo">
+    <span class="logo-icon">🐴</span>
+    <span class="logo-name">EquiManager</span>
+  </div>
+  <h1>Datenschutzerklärung</h1>
+  <p>Stand: Mai 2026 — Zuletzt aktualisiert: 30. Mai 2026</p>
+</header>
+
+<main>
+
+<!-- 1. Verantwortlicher ──────────────────────────────────── -->
+<div class="card">
+  <span class="badge">§ 1</span>
+  <h2>Verantwortlicher</h2>
+  <p>Verantwortlicher im Sinne der Datenschutz-Grundverordnung (DSGVO) ist:</p>
+  <div class="info-box">
+    <strong>Jannick Leppel</strong><br />
+    E-Mail: <a href="mailto:jannickleppel@gmail.com">jannickleppel@gmail.com</a>
+  </div>
+  <p>
+    Für Fragen zum Datenschutz wenden Sie sich bitte direkt an die oben genannte E-Mail-Adresse.
+  </p>
+</div>
+
+<!-- 2. Welche Daten werden erhoben ───────────────────────── -->
+<div class="card">
+  <span class="badge">§ 2</span>
+  <h2>Welche Daten werden erhoben?</h2>
+
+  <h3>2.1 Registrierungs- und Kontodaten</h3>
+  <p>Beim Erstellen eines Kontos erfassen wir:</p>
+  <ul>
+    <li>E-Mail-Adresse (Pflichtfeld)</li>
+    <li>Selbst gewähltes Passwort (wird verschlüsselt gespeichert, niemals im Klartext)</li>
+    <li>Profilname (optional)</li>
+  </ul>
+
+  <h3>2.2 Inhaltsdaten (von Ihnen eingetragen)</h3>
+  <p>Im Rahmen der Nutzung der App speichern wir ausschließlich die Daten, die Sie aktiv eingeben, darunter:</p>
+  <ul>
+    <li>Pferdedaten (Name, Rasse, Geburtsdatum, Gesundheitsdaten)</li>
+    <li>Stallbelegungsdaten und Stallverwaltungsinformationen</li>
+    <li>Terminbuchungen und Kalendereinträge</li>
+    <li>Kundendaten (Name, Kontaktdaten von Ihren Kunden)</li>
+    <li>Rechnungen und Buchhaltungsdaten</li>
+    <li>Nachrichten im internen Chat</li>
+    <li>Trainingseinträge, Futterplanung, Inventardaten</li>
+  </ul>
+
+  <h3>2.3 Technische Gerätedaten</h3>
+  <p>Für den stabilen Betrieb der App werden folgende technische Informationen verarbeitet:</p>
+  <ul>
+    <li>Anonymisierte Absturzberichte (keine personenbezogenen Daten)</li>
+    <li>App-Version und Betriebssystem-Version</li>
+    <li>Gerätekategorie (iPhone / iPad / Mac)</li>
+  </ul>
+
+  <h3>2.4 Zahlungsdaten (nur bei Abonnement)</h3>
+  <p>
+    Zahlungen werden ausschließlich über Apple In-App Purchases und RevenueCat abgewickelt.
+    Wir selbst speichern oder verarbeiten keine Kreditkarten- oder Bankdaten.
+  </p>
+</div>
+
+<!-- 3. Zweck der Verarbeitung ────────────────────────────── -->
+<div class="card">
+  <span class="badge">§ 3</span>
+  <h2>Zweck der Datenverarbeitung</h2>
+  <p>Ihre Daten werden ausschließlich für folgende Zwecke verarbeitet:</p>
+  <ul>
+    <li>Bereitstellung und Betrieb der EquiManager-App</li>
+    <li>Authentifizierung und Kontoverwaltung</li>
+    <li>Synchronisierung Ihrer Daten zwischen Geräten</li>
+    <li>Abwicklung von Abonnements und In-App-Käufen</li>
+    <li>Behebung technischer Fehler und Verbesserung der App-Stabilität</li>
+    <li>Beantwortung von Support-Anfragen</li>
+  </ul>
+  <div class="info-box">
+    Ihre Daten werden nicht für Werbezwecke genutzt. Wir verkaufen keine Daten an Dritte.
+  </div>
+</div>
+
+<!-- 4. Drittdienstleister ────────────────────────────────── -->
+<div class="card">
+  <span class="badge">§ 4</span>
+  <h2>Eingesetzte Drittdienstleister</h2>
+
+  <h3>4.1 Supabase (Datenbank & Authentifizierung)</h3>
+  <p>
+    Die App nutzt <strong>Supabase</strong> als Backend-Infrastruktur für Datenbankservices und Nutzerauthentifizierung.
+    Supabase speichert Ihre Daten auf Servern in der Europäischen Union (Frankfurt, Deutschland).
+  </p>
+  <ul>
+    <li>Anbieter: Supabase Inc., 970 Toa Payoh North #07-04, Singapur (EU-Server-Standort: Frankfurt)</li>
+    <li>Datenschutzrichtlinie: <a href="https://supabase.com/privacy" target="_blank" rel="noopener">supabase.com/privacy</a></li>
+    <li>Rechtsgrundlage: Art. 6 Abs. 1 lit. b DSGVO (Vertragserfüllung)</li>
+  </ul>
+
+  <h3>4.2 RevenueCat (Abonnementverwaltung)</h3>
+  <p>
+    Für die Verwaltung von Abonnements und In-App-Käufen setzen wir <strong>RevenueCat</strong> ein.
+    RevenueCat verarbeitet ausschließlich anonymisierte Nutzer-IDs und Kaufdaten — keine Zahlungsinformationen.
+  </p>
+  <ul>
+    <li>Anbieter: RevenueCat Inc., San Francisco, CA, USA</li>
+    <li>Datenschutzrichtlinie: <a href="https://www.revenuecat.com/privacy" target="_blank" rel="noopener">revenuecat.com/privacy</a></li>
+    <li>Rechtsgrundlage: Art. 6 Abs. 1 lit. b DSGVO (Vertragserfüllung) + Standardvertragsklauseln für Drittlandübermittlung</li>
+  </ul>
+
+  <h3>4.3 Apple (App Store & In-App Purchases)</h3>
+  <p>
+    Käufe und Abonnements werden über Apples In-App Purchase-System abgewickelt.
+    Apples Datenschutzrichtlinie gilt ergänzend.
+  </p>
+  <ul>
+    <li>Datenschutzrichtlinie: <a href="https://www.apple.com/legal/privacy/de-ww/" target="_blank" rel="noopener">apple.com/legal/privacy</a></li>
+  </ul>
+</div>
+
+<!-- 5. Speicherdauer ─────────────────────────────────────── -->
+<div class="card">
+  <span class="badge">§ 5</span>
+  <h2>Speicherdauer</h2>
+  <p>
+    Ihre Daten werden so lange gespeichert, wie Ihr Konto aktiv ist.
+    Nach Kündigung Ihres Kontos werden alle personenbezogenen Daten innerhalb von <strong>30 Tagen</strong> vollständig gelöscht,
+    sofern keine gesetzlichen Aufbewahrungsfristen (z. B. steuerrechtliche Pflichten von 10 Jahren für Rechnungsdaten) dem entgegenstehen.
+  </p>
+</div>
+
+<!-- 6. Ihre Rechte ───────────────────────────────────────── -->
+<div class="card">
+  <span class="badge">§ 6</span>
+  <h2>Ihre Rechte als betroffene Person</h2>
+  <p>Nach der DSGVO haben Sie folgende Rechte, die Sie jederzeit durch Kontaktaufnahme geltend machen können:</p>
+
+  <ul>
+    <li><strong>Auskunftsrecht (Art. 15 DSGVO):</strong> Sie können Auskunft über die zu Ihrer Person gespeicherten Daten verlangen.</li>
+    <li><strong>Berichtigungsrecht (Art. 16 DSGVO):</strong> Sie können die Berichtigung unrichtiger oder Vervollständigung unvollständiger Daten verlangen.</li>
+    <li><strong>Recht auf Löschung (Art. 17 DSGVO):</strong> Sie können die Löschung Ihrer Daten verlangen ("Recht auf Vergessenwerden").</li>
+    <li><strong>Recht auf Einschränkung der Verarbeitung (Art. 18 DSGVO):</strong> Sie können die Einschränkung der Verarbeitung Ihrer Daten verlangen.</li>
+    <li><strong>Recht auf Datenübertragbarkeit (Art. 20 DSGVO):</strong> Sie können Ihre Daten in einem maschinenlesbaren Format (JSON/CSV) anfordern und exportieren.</li>
+    <li><strong>Widerspruchsrecht (Art. 21 DSGVO):</strong> Sie können der Verarbeitung Ihrer Daten widersprechen.</li>
+  </ul>
+
+  <div class="info-box">
+    Zur Ausübung Ihrer Rechte wenden Sie sich an: <a href="mailto:jannickleppel@gmail.com">jannickleppel@gmail.com</a>
+  </div>
+
+  <p>
+    Sie haben zudem das Recht, sich bei einer Datenschutz-Aufsichtsbehörde zu beschweren.
+    Die zuständige Behörde ist der Landesbeauftragte für Datenschutz und Informationsfreiheit des jeweiligen Bundeslandes.
+  </p>
+</div>
+
+<!-- 7. Push-Benachrichtigungen ───────────────────────────── -->
+<div class="card">
+  <span class="badge">§ 7</span>
+  <h2>Push-Benachrichtigungen</h2>
+  <p>
+    Die App kann, mit Ihrer ausdrücklichen Zustimmung, Push-Benachrichtigungen an Ihr Gerät senden.
+    Diese werden für folgende Zwecke verwendet:
+  </p>
+  <ul>
+    <li>Terminerinnerungen (Tierarzt, Schmied, Training)</li>
+    <li>Erinnerungen bei fälligen Rechnungen</li>
+    <li>Gesundheitsbenachrichtigungen für Ihre Pferde</li>
+    <li>Neue Chat-Nachrichten</li>
+  </ul>
+  <p>
+    Sie können Push-Benachrichtigungen jederzeit in den iOS-Systemeinstellungen unter
+    <em>Einstellungen → Benachrichtigungen → EquiManager</em> deaktivieren.
+    Lokale Benachrichtigungen werden ausschließlich auf Ihrem Gerät verarbeitet.
+  </p>
+</div>
+
+<!-- 8. Datensicherheit ───────────────────────────────────── -->
+<div class="card">
+  <span class="badge">§ 8</span>
+  <h2>Datensicherheit</h2>
+  <p>Wir setzen folgende technische und organisatorische Maßnahmen zum Schutz Ihrer Daten ein:</p>
+  <ul>
+    <li>Verschlüsselte Datenübertragung (TLS/HTTPS)</li>
+    <li>Row Level Security (RLS) in der Datenbank — jeder Nutzer sieht nur seine eigenen Daten</li>
+    <li>Passwörter werden ausschließlich als Bcrypt-Hash gespeichert</li>
+    <li>Anonymisierte Absturzberichte ohne personenbezogene Daten</li>
+    <li>Regelmäßige Sicherheitsupdates der genutzten Infrastruktur</li>
+  </ul>
+</div>
+
+<!-- 9. Änderungen ────────────────────────────────────────── -->
+<div class="card">
+  <span class="badge">§ 9</span>
+  <h2>Änderungen dieser Datenschutzerklärung</h2>
+  <p>
+    Wir behalten uns vor, diese Datenschutzerklärung bei Bedarf anzupassen, um sie an geänderte Rechtslage
+    oder bei Änderungen des Dienstes sowie der Datenverarbeitung anzupassen.
+    Die aktuelle Version ist stets unter dieser URL abrufbar.
+    Das Datum der letzten Aktualisierung ist oben angegeben.
+  </p>
+</div>
+
+<!-- 10. Kontakt ──────────────────────────────────────────── -->
+<div class="card">
+  <span class="badge">§ 10</span>
+  <h2>Kontakt</h2>
+  <p>Bei Fragen, Anmerkungen oder zur Ausübung Ihrer Rechte:</p>
+  <div class="info-box">
+    <strong>Jannick Leppel</strong><br />
+    E-Mail: <a href="mailto:jannickleppel@gmail.com">jannickleppel@gmail.com</a>
+  </div>
+  <p>
+    Wir bemühen uns, Ihre Anfragen innerhalb von 30 Tagen zu beantworten.
+  </p>
+</div>
+
+</main>
+
+<footer>
+  <p>© 2026 Jannick Leppel · EquiManager · <a href="mailto:jannickleppel@gmail.com">jannickleppel@gmail.com</a></p>
+  <p style="margin-top:6px;">Diese Datenschutzerklärung gilt für die EquiManager iOS/macOS-App.</p>
+</footer>
+
+</body>
+</html>
